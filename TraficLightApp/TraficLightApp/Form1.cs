@@ -50,6 +50,10 @@ namespace TraficLightApp
 
         private void btnReset_Click(object sender, EventArgs e)
         {
+
+
+
+
             tmrLight.Stop();
             this.BackColor = Color.Red;
             interval = 1000;

@@ -10,10 +10,10 @@ using System.Windows.Forms;
 
 namespace TraficLightApp
 {
-    public partial class Form1 : Form
+    public partial class TrafficLight : Form
     {
         int interval = 1000;
-        public Form1()
+        public TrafficLight()
         {
             InitializeComponent();
         }

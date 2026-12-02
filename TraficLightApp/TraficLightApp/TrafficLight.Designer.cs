@@ -1,6 +1,6 @@
 ﻿namespace TraficLightApp
 {
-    partial class Form1
+    partial class TrafficLight
     {
         /// <summary>
         /// Required designer variable.
